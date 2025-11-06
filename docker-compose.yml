@@ -1,0 +1,12 @@
+version: '3'
+services:
+  web:
+    build:
+      context: ./services/docker
+      dockerfile: web.Dockerfile
+    ports:
+      - '8080:8080'
+  cron:
+    build:
+      context: ./services/docker
+      dockerfile: cron.Dockerfile
